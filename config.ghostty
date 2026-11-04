@@ -1,5 +1,8 @@
 config-file = ?auto/theme.ghostty
 
+# Start new terminals in Nushell as a login shell.
+command = direct:/opt/homebrew/bin/nu --login
+
 # Use Bitwarden's SSH agent for shells launched by Ghostty.
 env = SSH_AUTH_SOCK=/Users/miter/.bitwarden-ssh-agent.sock
 
