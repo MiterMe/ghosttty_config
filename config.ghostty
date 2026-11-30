@@ -1,7 +1,7 @@
 config-file = ?auto/theme.ghostty
 
 # Start new terminals in Nushell as a login shell.
-command = direct:/opt/homebrew/bin/nu --login
+# command = direct:/opt/homebrew/bin/nu --login
 
 # Use Bitwarden's SSH agent for shells launched by Ghostty.
 env = SSH_AUTH_SOCK=/Users/miter/.bitwarden-ssh-agent.sock
@@ -44,10 +44,10 @@ font-feature = liga=1
 macos-option-as-alt = true
 
 # Forward real Alt+arrow keys to tmux instead of Ghostty's word movement.
-keybind = alt+arrow_left=unbind
-keybind = alt+arrow_right=unbind
+# keybind = alt+arrow_left=unbind
+# keybind = alt+arrow_right=unbind
 
 # Match WezTerm clipboard shortcuts; also works when tmux is remote.
-keybind = alt+shift+v=paste_from_clipboard
-keybind = ctrl+shift+v=paste_from_clipboard
-keybind = shift+insert=paste_from_clipboard
+# keybind = alt+shift+v=paste_from_clipboard
+# keybind = ctrl+shift+v=paste_from_clipboard
+# keybind = shift+insert=paste_from_clipboard
