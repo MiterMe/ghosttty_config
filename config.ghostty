@@ -43,9 +43,9 @@ font-feature = liga=1
 # Treat both Option keys as Alt, regardless of the active keyboard layout.
 macos-option-as-alt = true
 
-# Forward real Alt+arrow keys to tmux instead of Ghostty's word movement.
-# keybind = alt+arrow_left=unbind
-# keybind = alt+arrow_right=unbind
+# Alt+Left / Alt+Right switch Ghostty tabs (overrides default word movement).
+keybind = alt+arrow_left=previous_tab
+keybind = alt+arrow_right=next_tab
 
 # Match WezTerm clipboard shortcuts; also works when tmux is remote.
 # keybind = alt+shift+v=paste_from_clipboard
