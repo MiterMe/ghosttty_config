@@ -9,12 +9,12 @@ env = SSH_AUTH_SOCK=/Users/miter/.bitwarden-ssh-agent.sock
 # Font settings from ~/.config/wezterm/miter/fonts.lua (macOS).
 font-size = 12
 
-# Regular and bold: Argon, with MiSans for Chinese.
-font-family = Monaspace Argon
+# Regular and bold: Neon, with MiSans for Chinese.
+font-family = Monaspace Neon
 font-family = MiSans
 font-style = Regular
 
-font-family-bold = Monaspace Argon
+font-family-bold = Monaspace Neon
 font-family-bold = MiSans
 font-style-bold = Bold
 
